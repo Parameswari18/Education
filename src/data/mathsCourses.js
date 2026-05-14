@@ -1,0 +1,78 @@
+export const mathsCourses = [
+  {
+    id: 201, title: 'Aptitude', subject: 'Maths', category: 'Maths',
+    instructor: 'Mr. Rajesh Kumar', duration: '20 hrs', level: 'Beginner',
+    rating: 4.8, students: 16400,
+    thumbnail: 'https://images.unsplash.com/photo-1596495578065-6e0763fa1178?w=400&h=250&fit=crop',
+    description: 'Master aptitude skills — number series, ratios, percentages, time-speed-distance for competitive exams.',
+    tags: ['Aptitude', 'Reasoning', 'Competitive Exams'],
+    lessons: [
+      { id: 1, title: 'Number Series and Patterns', duration: '22 min', videoId: 'Bx9bBMBFBSA', completed: false, content: 'Number Series and Patterns\n\nArithmetic Series: constant difference\n- 2, 5, 8, 11, 14 (difference +3)\n- 20, 15, 10, 5 (difference -5)\n\nGeometric Series: constant ratio\n- 2, 4, 8, 16, 32 (ratio x2)\n- 81, 27, 9, 3 (ratio /3)\n\nSquare Series: 1, 4, 9, 16, 25\nCube Series: 1, 8, 27, 64, 125\n\nPercentage: % increase = (increase/original) x 100\nPrice 80 to 100: increase=20, % = (20/80)x100 = 25%' },
+      { id: 2, title: 'Time Speed Distance', duration: '25 min', videoId: 'mvOkMYCygps', completed: false, content: 'Time Speed Distance\n\nFormulas:\n- Speed = Distance / Time\n- Distance = Speed x Time\n- Time = Distance / Speed\n\nExamples:\n- 240 km in 3 hours: Speed = 80 km/h\n- 90 km/h for 2.5 hours: Distance = 225 km\n\nUnit Conversion:\n- km/h to m/s: multiply by 5/18\n- m/s to km/h: multiply by 18/5\n\nRelative Speed:\n- Same direction: |v1 - v2|\n- Opposite direction: v1 + v2' },
+    ],
+    quiz: { id: 201, questions: [
+      { id: 1, question: 'Next in: 2, 5, 8, 11, ?', options: ['13', '14', '15', '16'], correct: 1 },
+      { id: 2, question: 'Next in: 2, 4, 8, 16, ?', options: ['24', '28', '32', '36'], correct: 2 },
+      { id: 3, question: 'Speed =', options: ['Distance x Time', 'Distance / Time', 'Time / Distance', 'Distance + Time'], correct: 1 },
+      { id: 4, question: 'Price rises 80 to 100. % increase?', options: ['20%', '25%', '30%', '15%'], correct: 1 },
+      { id: 5, question: 'Simplify ratio 12:18', options: ['3:4', '2:3', '4:6', '6:9'], correct: 1 },
+    ]},
+  },
+  {
+    id: 202, title: 'Algebra', subject: 'Maths', category: 'Maths',
+    instructor: 'Ms. Patricia Lee', duration: '24 hrs', level: 'Beginner',
+    rating: 4.7, students: 8900,
+    thumbnail: 'https://images.unsplash.com/photo-1635070041078-e363dbe005cb?w=400&h=250&fit=crop',
+    description: 'Master algebra — variables, linear equations, quadratics, simultaneous equations, and graphs.',
+    tags: ['Algebra', 'Equations', 'Quadratics'],
+    lessons: [
+      { id: 1, title: 'Linear Equations', duration: '22 min', videoId: 'NybHckSEQBI', completed: false, content: 'Linear Equations\n\nVariables: letters representing unknown values (x, y, z)\n\nSolving:\n- One-step: x + 7 = 12 -> x = 5\n- Two-step: 2x + 3 = 11 -> x = 4\n- Multi-step: 3(x+2) = 21 -> x = 5\n\nRule: whatever you do to one side, do to the other\n\nLinear Graphs: y = mx + c\n- m = slope\n- c = y-intercept\n- Example: y = 2x + 3 (slope=2, y-intercept=3)' },
+      { id: 2, title: 'Quadratic Equations', duration: '30 min', videoId: 'Zy5yn4Wd1wI', completed: false, content: 'Quadratic Equations: ax2 + bx + c = 0\n\nFactorisation:\nx2 + 5x + 6 = 0 -> (x+2)(x+3) = 0 -> x=-2 or x=-3\n\nQuadratic Formula:\nx = (-b +/- sqrt(b2-4ac)) / 2a\n\nDiscriminant (b2-4ac):\n- > 0: two real solutions\n- = 0: one repeated solution\n- < 0: no real solutions\n\nSimultaneous Equations:\n2x+3y=12 and 4x-3y=6\nAdd: 6x=18 -> x=3, y=2' },
+    ],
+    quiz: { id: 202, questions: [
+      { id: 1, question: 'Solve: 2x + 3 = 11', options: ['x=3', 'x=4', 'x=5', 'x=7'], correct: 1 },
+      { id: 2, question: 'In y=mx+c, m represents:', options: ['y-intercept', 'x-intercept', 'Slope', 'Origin'], correct: 2 },
+      { id: 3, question: 'Solve: x2 + 5x + 6 = 0', options: ['x=2,3', 'x=-2,-3', 'x=1,-6', 'x=-1,6'], correct: 1 },
+      { id: 4, question: 'Discriminant < 0 means:', options: ['Two real solutions', 'One solution', 'No real solutions', 'Infinite solutions'], correct: 2 },
+      { id: 5, question: 'Solve: 2x+3y=12, 4x-3y=6', options: ['x=2,y=3', 'x=3,y=2', 'x=4,y=1', 'x=1,y=4'], correct: 1 },
+    ]},
+  },
+  {
+    id: 203, title: 'Geometry', subject: 'Maths', category: 'Maths',
+    instructor: 'Dr. Robert Singh', duration: '26 hrs', level: 'Intermediate',
+    rating: 4.7, students: 6700,
+    thumbnail: 'https://images.unsplash.com/photo-1509228627152-72ae9ae6848d?w=400&h=250&fit=crop',
+    description: 'Explore shapes, angles, area, perimeter, volume, circle theorems, and transformations.',
+    tags: ['Geometry', 'Shapes', 'Circles'],
+    lessons: [
+      { id: 1, title: 'Angles and Triangles', duration: '25 min', videoId: 'Zy5yn4Wd1wI', completed: false, content: 'Angles and Triangles\n\nTypes of Angles:\n- Acute: less than 90\n- Right: exactly 90\n- Obtuse: 90 to 180\n- Straight: exactly 180\n\nTriangles:\n- Equilateral: all 3 sides equal, all angles 60\n- Isosceles: 2 sides equal\n- Scalene: no sides equal\n\nPythagorean Theorem: a2 + b2 = c2\nExample: a=3, b=4 -> c=5\n\nArea Formulas:\n- Rectangle: l x w\n- Triangle: 0.5 x b x h\n- Circle: pi x r2' },
+      { id: 2, title: 'Circle Theorems and Transformations', duration: '28 min', videoId: 'Zy5yn4Wd1wI', completed: false, content: 'Circle Theorems:\n1. Angle at centre = 2x angle at circumference\n2. Angles in same segment are equal\n3. Angle in semicircle = 90\n4. Opposite angles in cyclic quadrilateral = 180\n\nTransformations:\n- Translation: move by vector\n- Reflection in x-axis: (x,y) -> (x,-y)\n- Reflection in y-axis: (x,y) -> (-x,y)\n- Rotation 90 CW: (x,y) -> (y,-x)\n- Enlargement: scale factor from centre' },
+    ],
+    quiz: { id: 203, questions: [
+      { id: 1, question: 'Sum of angles in a triangle:', options: ['90', '180', '270', '360'], correct: 1 },
+      { id: 2, question: 'Pythagoras: a=3, b=4, c=?', options: ['5', '6', '7', '8'], correct: 0 },
+      { id: 3, question: 'Area of circle with radius 5:', options: ['25pi', '10pi', '5pi', '50pi'], correct: 0 },
+      { id: 4, question: 'Angle in a semicircle is always:', options: ['45', '60', '90', '180'], correct: 2 },
+      { id: 5, question: 'Reflecting (3,4) in x-axis gives:', options: ['(-3,4)', '(3,-4)', '(-3,-4)', '(4,3)'], correct: 1 },
+    ]},
+  },
+  {
+    id: 204, title: 'Trigonometry', subject: 'Maths', category: 'Maths',
+    instructor: 'Prof. Samuel Okafor', duration: '26 hrs', level: 'Intermediate',
+    rating: 4.8, students: 6300,
+    thumbnail: 'https://images.unsplash.com/photo-1509228468518-180dd4864904?w=400&h=250&fit=crop',
+    description: 'Master trigonometric ratios, sine and cosine rules, graphs, and real-world applications.',
+    tags: ['Trigonometry', 'Sine', 'Cosine'],
+    lessons: [
+      { id: 1, title: 'SOH CAH TOA', duration: '25 min', videoId: 'Zy5yn4Wd1wI', completed: false, content: 'Trigonometric Ratios\n\nSOH CAH TOA:\n- Sin = Opposite / Hypotenuse\n- Cos = Adjacent / Hypotenuse\n- Tan = Opposite / Adjacent\n\nSpecial Angles:\n- sin 30 = 0.5, cos 30 = sqrt(3)/2\n- sin 45 = cos 45 = 1/sqrt(2)\n- sin 60 = sqrt(3)/2, cos 60 = 0.5\n- sin 90 = 1, cos 90 = 0\n\nSine Rule: a/sinA = b/sinB = c/sinC\nCosine Rule: a2 = b2 + c2 - 2bc cosA' },
+      { id: 2, title: 'Trig Graphs and Identities', duration: '28 min', videoId: 'Zy5yn4Wd1wI', completed: false, content: 'Trig Graphs and Identities\n\ny = sin x:\n- Period: 360, Amplitude: 1\n- Range: -1 to 1\n\ny = cos x:\n- Period: 360, Amplitude: 1\n\ny = tan x:\n- Period: 180\n- Undefined at 90, 270\n\nKey Identities:\n- sin2(x) + cos2(x) = 1\n- tan(x) = sin(x) / cos(x)\n- sin(90-x) = cos(x)' },
+    ],
+    quiz: { id: 204, questions: [
+      { id: 1, question: 'SOH means:', options: ['Sin=Opp/Hyp', 'Sin=Adj/Hyp', 'Sin=Opp/Adj', 'Sin=Hyp/Opp'], correct: 0 },
+      { id: 2, question: 'sin 30 =', options: ['sqrt(3)/2', '0.5', '1/sqrt(2)', '1'], correct: 1 },
+      { id: 3, question: 'Period of y = sin x:', options: ['90', '180', '270', '360'], correct: 3 },
+      { id: 4, question: 'sin2(x) + cos2(x) =', options: ['0', '2', '1', 'tan(x)'], correct: 2 },
+      { id: 5, question: 'Sine Rule used when:', options: ['Right triangles only', 'Two angles and one side known', 'Three sides known', 'One angle known'], correct: 1 },
+    ]},
+  },
+];

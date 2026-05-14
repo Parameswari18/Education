@@ -1,0 +1,78 @@
+export const dataSciCourses = [
+  {
+    id: 401, title: 'Data Analysis', subject: 'Data Science', category: 'Data Science',
+    instructor: 'Dr. Michael Chen', duration: '25 hrs', level: 'Beginner',
+    rating: 4.8, students: 12400,
+    thumbnail: 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=250&fit=crop',
+    description: 'Learn data analysis with Python — NumPy, Pandas, statistics, and extracting insights from real datasets.',
+    tags: ['Data Analysis', 'Python', 'Pandas'],
+    lessons: [
+      { id: 1, title: 'NumPy and Pandas', duration: '28 min', videoId: 'vmEHCJofslg', completed: false, content: 'NumPy and Pandas\n\nNumPy:\nimport numpy as np\narr = np.array([1, 2, 3, 4, 5])\nprint(arr.mean())  # 3.0\nprint(arr.sum())   # 15\nprint(arr * 2)     # [2,4,6,8,10]\n\nPandas:\nimport pandas as pd\ndf = pd.DataFrame({\n  "Name": ["Alice", "Bob", "Charlie"],\n  "Age": [25, 30, 35],\n  "Score": [85, 92, 78]\n})\nprint(df.head())\nprint(df.describe())\nprint(df[df["Age"] > 28])' },
+      { id: 2, title: 'Statistics and EDA', duration: '30 min', videoId: 'vmEHCJofslg', completed: false, content: 'Statistics and Exploratory Data Analysis\n\nMeasures of Central Tendency:\n- Mean: sum / count\n- Median: middle value\n- Mode: most frequent value\n\nMeasures of Spread:\n- Range: max - min\n- Variance: average squared deviation\n- Standard Deviation: sqrt(variance)\n\nEDA Steps:\n1. Load and inspect data\n2. Check for missing values\n3. Understand distributions\n4. Find correlations\n5. Visualise patterns\n\nPandas EDA:\ndf.info()\ndf.describe()\ndf.isnull().sum()\ndf.corr()' },
+    ],
+    quiz: { id: 401, questions: [
+      { id: 1, question: 'NumPy is used for:', options: ['Web development', 'Numerical computing', 'Database management', 'UI design'], correct: 1 },
+      { id: 2, question: 'Pandas DataFrame is:', options: ['1D array', '2D labeled data structure', 'Dictionary', 'List of lists'], correct: 1 },
+      { id: 3, question: 'df.describe() shows:', options: ['First 5 rows', 'Basic statistics', 'Column names', 'Data types'], correct: 1 },
+      { id: 4, question: 'Mean of [4,7,2,9,3]:', options: ['4', '5', '6', '7'], correct: 1 },
+      { id: 5, question: 'Median of [2,3,4,7,9]:', options: ['3', '4', '5', '7'], correct: 1 },
+    ]},
+  },
+  {
+    id: 402, title: 'Data Engineering', subject: 'Data Science', category: 'Data Science',
+    instructor: 'Ms. Angela Torres', duration: '30 hrs', level: 'Intermediate',
+    rating: 4.7, students: 8200,
+    thumbnail: 'https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=400&h=250&fit=crop',
+    description: 'Master data engineering — SQL, ETL pipelines, data warehousing, and building scalable data infrastructure.',
+    tags: ['SQL', 'ETL', 'Data Pipelines'],
+    lessons: [
+      { id: 1, title: 'SQL Fundamentals', duration: '28 min', videoId: 'HXV3zeQKqGY', completed: false, content: 'SQL Fundamentals\n\nCREATE TABLE:\nCREATE TABLE students (\n  id INT PRIMARY KEY,\n  name VARCHAR(100) NOT NULL,\n  age INT,\n  email VARCHAR(150) UNIQUE\n);\n\nINSERT:\nINSERT INTO students (name, age) VALUES ("Alice", 20);\n\nSELECT:\nSELECT * FROM students;\nSELECT name FROM students WHERE age > 18;\nSELECT * FROM students ORDER BY name ASC;\n\nUPDATE:\nUPDATE students SET age=21 WHERE name="Alice";\n\nJOIN:\nSELECT s.name, c.title\nFROM students s\nINNER JOIN courses c ON s.id = c.student_id;' },
+      { id: 2, title: 'ETL Pipelines', duration: '32 min', videoId: 'HXV3zeQKqGY', completed: false, content: 'ETL Pipelines\n\nETL = Extract, Transform, Load\n\nExtract:\n- Read from databases, APIs, files\n- Handle different formats: CSV, JSON, XML\n\nTransform:\n- Clean data (remove nulls, duplicates)\n- Standardise formats\n- Apply business rules\n- Aggregate data\n\nLoad:\n- Write to data warehouse\n- Incremental vs full load\n\nPython ETL Example:\nimport pandas as pd\ndf = pd.read_csv("data.csv")       # Extract\ndf = df.dropna()                    # Transform\ndf.to_sql("table", conn)           # Load\n\nData Warehouse vs Database:\n- OLTP: transactional, row-based\n- OLAP: analytical, column-based' },
+    ],
+    quiz: { id: 402, questions: [
+      { id: 1, question: 'SQL stands for:', options: ['Structured Query Language', 'Simple Query Logic', 'Standard Question Language', 'System Query List'], correct: 0 },
+      { id: 2, question: 'Which command retrieves data?', options: ['INSERT', 'UPDATE', 'SELECT', 'DELETE'], correct: 2 },
+      { id: 3, question: 'ETL stands for:', options: ['Extract Transform Load', 'Enter Transfer List', 'Edit Table Log', 'Export Table Link'], correct: 0 },
+      { id: 4, question: 'PRIMARY KEY does what?', options: ['Encrypts data', 'Uniquely identifies each row', 'Sorts the table', 'Joins tables'], correct: 1 },
+      { id: 5, question: 'INNER JOIN returns:', options: ['All left rows', 'All right rows', 'All rows from both', 'Only matching rows from both'], correct: 3 },
+    ]},
+  },
+  {
+    id: 403, title: 'Machine Learning', subject: 'Data Science', category: 'Data Science',
+    instructor: 'Prof. Daniel Wu', duration: '40 hrs', level: 'Advanced',
+    rating: 4.9, students: 9100,
+    thumbnail: 'https://images.unsplash.com/photo-1677442135703-1787eea5ce01?w=400&h=250&fit=crop',
+    description: 'Explore ML algorithms, neural networks, supervised and unsupervised learning, and real-world AI applications.',
+    tags: ['Machine Learning', 'AI', 'Neural Networks'],
+    lessons: [
+      { id: 1, title: 'ML Fundamentals', duration: '35 min', videoId: 'ukzFI9rgwfU', completed: false, content: 'Machine Learning Fundamentals\n\nTypes of ML:\n1. Supervised Learning: trained on labelled data\n   - Classification: spam/not spam\n   - Regression: predict house price\n\n2. Unsupervised Learning: finds patterns in unlabelled data\n   - Clustering: K-Means\n   - Dimensionality Reduction: PCA\n\n3. Reinforcement Learning: agent learns via rewards\n   - Used in: game AI, robotics\n\nKey Concepts:\n- Training set: 80% of data\n- Test set: 20% of data\n- Overfitting: memorises training, fails on new data\n- Underfitting: model too simple' },
+      { id: 2, title: 'Algorithms and Neural Networks', duration: '38 min', videoId: 'ukzFI9rgwfU', completed: false, content: 'Algorithms and Neural Networks\n\nLinear Regression:\ny = mx + b\nMinimise: sum of (actual - predicted)2\n\nLogistic Regression:\nFor classification (0 or 1)\nUses sigmoid function\n\nDecision Trees:\n- Split data based on features\n- Easy to interpret\n\nRandom Forest:\n- Ensemble of decision trees\n- Reduces overfitting\n\nNeural Networks:\nInput Layer -> Hidden Layers -> Output Layer\nActivation functions: ReLU, Sigmoid, Tanh\n\nEvaluation Metrics:\n- Accuracy = correct / total\n- Precision, Recall, F1 Score\n- MSE for regression' },
+    ],
+    quiz: { id: 403, questions: [
+      { id: 1, question: 'Supervised learning uses:', options: ['Unlabelled data', 'Labelled data', 'No data', 'Random data'], correct: 1 },
+      { id: 2, question: 'Overfitting means:', options: ['Model too simple', 'Memorises training, fails on new data', 'Too few parameters', 'Trains too slowly'], correct: 1 },
+      { id: 3, question: 'K-Means is an example of:', options: ['Supervised learning', 'Reinforcement learning', 'Unsupervised clustering', 'Neural network'], correct: 2 },
+      { id: 4, question: 'Typical test data percentage:', options: ['50%', '30%', '20%', '10%'], correct: 2 },
+      { id: 5, question: 'Neural network layers:', options: ['Input only', 'Input and Output', 'Input, Hidden, Output', 'Hidden only'], correct: 2 },
+    ]},
+  },
+  {
+    id: 404, title: 'Data Visualization', subject: 'Data Science', category: 'Data Science',
+    instructor: 'Ms. Priya Mehta', duration: '22 hrs', level: 'Beginner',
+    rating: 4.7, students: 10300,
+    thumbnail: 'https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=250&fit=crop',
+    description: 'Create compelling data visualizations with Matplotlib, Seaborn, and Plotly to communicate insights effectively.',
+    tags: ['Visualization', 'Matplotlib', 'Charts'],
+    lessons: [
+      { id: 1, title: 'Matplotlib and Seaborn', duration: '25 min', videoId: 'vmEHCJofslg', completed: false, content: 'Matplotlib and Seaborn\n\nMatplotlib Basics:\nimport matplotlib.pyplot as plt\n\n# Line chart\nplt.plot([1,2,3,4], [10,20,15,25])\nplt.title("Sales Over Time")\nplt.xlabel("Month")\nplt.ylabel("Sales")\nplt.show()\n\n# Bar chart\nplt.bar(["A","B","C"], [30,50,20])\n\n# Histogram\nplt.hist(data, bins=10)\n\nSeaborn:\nimport seaborn as sns\nsns.heatmap(df.corr(), annot=True)\nsns.boxplot(x="category", y="value", data=df)\nsns.scatterplot(x="age", y="score", data=df)' },
+      { id: 2, title: 'Chart Types and Best Practices', duration: '22 min', videoId: 'vmEHCJofslg', completed: false, content: 'Chart Types and Best Practices\n\nChoosing the Right Chart:\n- Line chart: trends over time\n- Bar chart: comparing categories\n- Pie chart: parts of a whole (max 5 slices)\n- Scatter plot: relationship between two variables\n- Histogram: distribution of data\n- Heatmap: correlation matrix\n- Box plot: distribution and outliers\n\nBest Practices:\n1. Keep it simple - remove clutter\n2. Use appropriate colours\n3. Label axes clearly\n4. Add a descriptive title\n5. Highlight key insights\n6. Use consistent scales\n7. Avoid 3D charts (misleading)' },
+    ],
+    quiz: { id: 404, questions: [
+      { id: 1, question: 'Best chart for trends over time:', options: ['Bar chart', 'Pie chart', 'Line chart', 'Scatter plot'], correct: 2 },
+      { id: 2, question: 'Seaborn heatmap is used for:', options: ['Time series', 'Correlation matrix', 'Distribution', 'Comparison'], correct: 1 },
+      { id: 3, question: 'Histogram shows:', options: ['Trends over time', 'Category comparison', 'Distribution of data', 'Correlation'], correct: 2 },
+      { id: 4, question: 'Scatter plot shows:', options: ['Parts of a whole', 'Relationship between two variables', 'Trends over time', 'Category comparison'], correct: 1 },
+      { id: 5, question: 'Best practice for charts:', options: ['Use 3D always', 'Add as much data as possible', 'Keep it simple and label clearly', 'Use many colours'], correct: 2 },
+    ]},
+  },
+];

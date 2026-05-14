@@ -1,0 +1,78 @@
+export const webDevCourses = [
+  {
+    id: 501, title: 'HTML', subject: 'Web Development', category: 'Web Development',
+    instructor: 'Mr. Tom Richards', duration: '15 hrs', level: 'Beginner',
+    rating: 4.7, students: 18200,
+    thumbnail: 'https://images.unsplash.com/photo-1547658719-da2b51169166?w=400&h=250&fit=crop',
+    description: 'Build web pages from scratch with HTML5 — structure, semantic tags, forms, tables, and accessibility.',
+    tags: ['HTML', 'Web', 'Frontend'],
+    lessons: [
+      { id: 1, title: 'HTML Structure and Tags', duration: '22 min', videoId: 'UB1O30fR-EE', completed: false, content: 'HTML Structure and Tags\n\nBasic Document:\n<!DOCTYPE html>\n<html>\n<head><title>Page</title></head>\n<body>\n  <h1>Hello World</h1>\n  <p>Welcome to my site.</p>\n</body>\n</html>\n\nCommon Tags:\n- h1-h6: Headings\n- p: Paragraph\n- a: Link\n- img: Image\n- div: Container\n- ul/li: Unordered list\n- ol/li: Ordered list\n- table/tr/td: Table\n\nSemantic HTML5:\nheader, nav, main, article, section, aside, footer' },
+      { id: 2, title: 'Forms and Attributes', duration: '20 min', videoId: 'UB1O30fR-EE', completed: false, content: 'Forms and Attributes\n\nHTML Form:\n<form action="/submit" method="POST">\n  <input type="text" name="name" placeholder="Your name">\n  <input type="email" name="email">\n  <input type="password" name="pass">\n  <input type="checkbox" name="agree"> I agree\n  <select name="country">\n    <option>India</option>\n    <option>USA</option>\n  </select>\n  <textarea name="message"></textarea>\n  <button type="submit">Submit</button>\n</form>\n\nImportant Attributes:\n- id: unique identifier\n- class: CSS class\n- href: link destination\n- src: image source\n- alt: image description\n- required: mandatory field' },
+    ],
+    quiz: { id: 501, questions: [
+      { id: 1, question: 'HTML stands for:', options: ['HyperText Markup Language', 'High Tech Modern Language', 'HyperText Modern Links', 'Home Tool Markup Language'], correct: 0 },
+      { id: 2, question: 'Which tag creates a hyperlink?', options: ['link', 'href', 'a', 'url'], correct: 2 },
+      { id: 3, question: 'Semantic HTML5 navigation tag:', options: ['menu', 'nav', 'header', 'section'], correct: 1 },
+      { id: 4, question: 'Which input type for email?', options: ['type="mail"', 'type="email"', 'type="text"', 'type="input"'], correct: 1 },
+      { id: 5, question: 'alt attribute on img is for:', options: ['Image size', 'Image description for accessibility', 'Image link', 'Image style'], correct: 1 },
+    ]},
+  },
+  {
+    id: 502, title: 'CSS', subject: 'Web Development', category: 'Web Development',
+    instructor: 'Ms. Emma Wilson', duration: '18 hrs', level: 'Beginner',
+    rating: 4.6, students: 15600,
+    thumbnail: 'https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&h=250&fit=crop',
+    description: 'Style beautiful websites with CSS3 — selectors, box model, flexbox, grid, animations, and responsive design.',
+    tags: ['CSS', 'Flexbox', 'Responsive'],
+    lessons: [
+      { id: 1, title: 'CSS Basics and Box Model', duration: '25 min', videoId: 'yfoY53QXEnI', completed: false, content: 'CSS Basics and Box Model\n\nCSS Syntax:\nh1 { color: blue; font-size: 32px; }\n\nSelectors:\np {}        element selector\n.card {}    class selector\n#header {}  id selector\n\nBox Model (outside to inside):\nMargin > Border > Padding > Content\n\nCommon Properties:\ncolor, background-color, font-size, font-family\nwidth, height, margin, padding, border\ndisplay, position, top, left, right, bottom\n\nColors:\n- Named: red, blue, green\n- Hex: #ff0000\n- RGB: rgb(255, 0, 0)\n- RGBA: rgba(255, 0, 0, 0.5)' },
+      { id: 2, title: 'Flexbox and Responsive Design', duration: '28 min', videoId: 'yfoY53QXEnI', completed: false, content: 'Flexbox and Responsive Design\n\nFlexbox:\n.container {\n  display: flex;\n  justify-content: center;  /* horizontal */\n  align-items: center;      /* vertical */\n  gap: 16px;\n  flex-wrap: wrap;\n}\n\njustify-content values:\nflex-start, flex-end, center, space-between, space-around\n\nalign-items values:\nflex-start, flex-end, center, stretch\n\nCSS Grid:\n.grid {\n  display: grid;\n  grid-template-columns: repeat(3, 1fr);\n  gap: 20px;\n}\n\nMedia Queries (Responsive):\n@media (max-width: 768px) {\n  .container { flex-direction: column; }\n}\n@media (max-width: 480px) {\n  h1 { font-size: 24px; }\n}' },
+    ],
+    quiz: { id: 502, questions: [
+      { id: 1, question: 'CSS property for text color:', options: ['font-color', 'text-color', 'color', 'foreground'], correct: 2 },
+      { id: 2, question: 'display:flex does what?', options: ['Hides element', 'Makes flexible layout', 'Adds border', 'Changes font size'], correct: 1 },
+      { id: 3, question: 'Box model from outside in:', options: ['Content Padding Border Margin', 'Margin Border Padding Content', 'Border Margin Content Padding', 'Padding Content Margin Border'], correct: 1 },
+      { id: 4, question: 'Media queries are used for:', options: ['Playing media', 'Responsive design', 'Animations', 'Database queries'], correct: 1 },
+      { id: 5, question: 'justify-content: space-between does:', options: ['Centers items', 'Puts equal space between items', 'Aligns to start', 'Aligns to end'], correct: 1 },
+    ]},
+  },
+  {
+    id: 503, title: 'JavaScript', subject: 'Web Development', category: 'Web Development',
+    instructor: 'Mr. James Martinez', duration: '35 hrs', level: 'Intermediate',
+    rating: 4.8, students: 21400,
+    thumbnail: 'https://images.unsplash.com/photo-1627398242454-45a1465c2479?w=400&h=250&fit=crop',
+    description: 'Master JavaScript — variables, functions, DOM manipulation, events, async/await, and ES6+ features.',
+    tags: ['JavaScript', 'ES6', 'DOM'],
+    lessons: [
+      { id: 1, title: 'JavaScript Fundamentals', duration: '30 min', videoId: 'W6NZfCO5SIk', completed: false, content: 'JavaScript Fundamentals\n\nVariables:\nlet name = "Alice";\nconst age = 20;\nvar old = "avoid this";\n\nData Types:\nstring, number, boolean, null, undefined, object, array\n\nFunctions:\nfunction greet(name) { return "Hello " + name; }\nconst greet = (name) => "Hello " + name;\n\nArrays:\nconst fruits = ["apple", "banana", "cherry"];\nfruits.push("mango");\nfruits.filter(f => f.length > 5);\nfruits.map(f => f.toUpperCase());\n\nObjects:\nconst person = { name: "Alice", age: 20 };\nconsole.log(person.name);\n\nDestructuring:\nconst { name, age } = person;\nconst [first, second] = fruits;' },
+      { id: 2, title: 'DOM and Async JavaScript', duration: '32 min', videoId: 'W6NZfCO5SIk', completed: false, content: 'DOM and Async JavaScript\n\nDOM Manipulation:\ndocument.getElementById("btn")\ndocument.querySelector(".card")\ndocument.querySelectorAll("p")\n\nelement.textContent = "New text";\nelement.style.color = "red";\nelement.classList.add("active");\n\nEvents:\nbtn.addEventListener("click", () => {\n  console.log("Button clicked!");\n});\n\nFetch API:\nfetch("https://api.example.com/data")\n  .then(res => res.json())\n  .then(data => console.log(data));\n\nAsync/Await:\nasync function getData() {\n  const res = await fetch(url);\n  const data = await res.json();\n  return data;\n}\n\nPromises:\nnew Promise((resolve, reject) => {\n  setTimeout(() => resolve("Done!"), 1000);\n});' },
+    ],
+    quiz: { id: 503, questions: [
+      { id: 1, question: 'let vs const:', options: ['Same thing', 'let can be reassigned, const cannot', 'const can be reassigned, let cannot', 'Both cannot be reassigned'], correct: 1 },
+      { id: 2, question: 'Arrow function syntax:', options: ['function() {}', '() => {}', 'func() {}', '-> {}'], correct: 1 },
+      { id: 3, question: 'document.querySelector selects:', options: ['All matching elements', 'First matching element', 'Last matching element', 'Random element'], correct: 1 },
+      { id: 4, question: 'async/await is used for:', options: ['Loops', 'Asynchronous operations', 'Creating objects', 'Styling'], correct: 1 },
+      { id: 5, question: 'Array.map() does:', options: ['Filters elements', 'Transforms each element', 'Sorts elements', 'Removes elements'], correct: 1 },
+    ]},
+  },
+  {
+    id: 504, title: 'React.js', subject: 'Web Development', category: 'Web Development',
+    instructor: 'Ms. Sarah Johnson', duration: '40 hrs', level: 'Intermediate',
+    rating: 4.9, students: 16800,
+    thumbnail: 'https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=400&h=250&fit=crop',
+    description: 'Master React.js — components, hooks, state management, routing, and build real-world applications.',
+    tags: ['React', 'JavaScript', 'Frontend'],
+    lessons: [
+      { id: 1, title: 'React Components and JSX', duration: '28 min', videoId: 'Tn6-PIqc4UM', completed: false, content: 'React Components and JSX\n\nHello World:\nfunction App() {\n  return <h1>Hello World</h1>;\n}\n\nJSX Rules:\n- Return one root element\n- Use className instead of class\n- Close all tags: <img />\n- JavaScript in {curly braces}\n\nProps:\nfunction Welcome({ name }) {\n  return <h1>Hello, {name}!</h1>;\n}\n<Welcome name="Alice" />\n\nLists:\nconst items = ["a", "b", "c"];\nreturn (\n  <ul>\n    {items.map((item, i) => (\n      <li key={i}>{item}</li>\n    ))}\n  </ul>\n);' },
+      { id: 2, title: 'Hooks and State Management', duration: '32 min', videoId: 'TNhaISOUy6Q', completed: false, content: 'Hooks and State Management\n\nuseState:\nconst [count, setCount] = useState(0);\n<button onClick={() => setCount(count + 1)}>\n  Count: {count}\n</button>\n\nuseEffect:\nuseEffect(() => {\n  fetch("/api/data")\n    .then(r => r.json())\n    .then(d => setData(d));\n}, []); // runs once on mount\n\nuseContext:\nconst theme = useContext(ThemeContext);\n\nCustom Hook:\nfunction useLocalStorage(key, initial) {\n  const [value, setValue] = useState(\n    () => JSON.parse(localStorage.getItem(key)) || initial\n  );\n  useEffect(() => {\n    localStorage.setItem(key, JSON.stringify(value));\n  }, [key, value]);\n  return [value, setValue];\n}' },
+    ],
+    quiz: { id: 504, questions: [
+      { id: 1, question: 'React is primarily used for:', options: ['Server-side rendering', 'Building user interfaces', 'Database management', 'Network requests'], correct: 1 },
+      { id: 2, question: 'JSX stands for:', options: ['JavaScript XML', 'Java Syntax Extension', 'JSON XML', 'JavaScript Extension'], correct: 0 },
+      { id: 3, question: 'useState hook is used for:', options: ['Side effects', 'Managing component state', 'Context', 'Refs'], correct: 1 },
+      { id: 4, question: 'useEffect with [] runs:', options: ['On every render', 'Once on mount', 'On unmount only', 'Never'], correct: 1 },
+      { id: 5, question: 'Props in React are:', options: ['Mutable state', 'Read-only inputs to components', 'Global variables', 'CSS classes'], correct: 1 },
+    ]},
+  },
+];

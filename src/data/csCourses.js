@@ -1,0 +1,78 @@
+export const csCourses = [
+  {
+    id: 301, title: 'C Programming', subject: 'Computer Science', category: 'Computer Science',
+    instructor: 'Mr. Arjun Sharma', duration: '30 hrs', level: 'Beginner',
+    rating: 4.8, students: 14600,
+    thumbnail: 'https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=400&h=250&fit=crop',
+    description: 'Learn C programming from scratch — variables, loops, functions, arrays, pointers, and file handling.',
+    tags: ['C', 'Programming', 'Systems'],
+    lessons: [
+      { id: 1, title: 'C Basics', duration: '25 min', videoId: 'KJgsSFOSQv0', completed: false, content: 'C Programming Basics\n\nHello World:\n#include <stdio.h>\nint main() {\n  printf("Hello World");\n  return 0;\n}\n\nVariables:\nint age = 20;\nfloat price = 9.99;\nchar grade = A;\n\nInput:\nscanf("%d", &num);\n\nFormat Specifiers:\n%d = int, %f = float, %c = char, %s = string' },
+      { id: 2, title: 'Loops Arrays Functions', duration: '30 min', videoId: 'KJgsSFOSQv0', completed: false, content: 'Loops Arrays Functions\n\nFor Loop:\nfor(int i=0; i<5; i++) { printf("%d", i); }\n\nArrays:\nint marks[5] = {90, 85, 78, 92, 88};\n\nFunctions:\nint add(int a, int b) { return a + b; }\n\nPointers:\nint x = 10;\nint *ptr = &x;\nprintf("%d", *ptr); // prints 10' },
+    ],
+    quiz: { id: 301, questions: [
+      { id: 1, question: 'Header for printf?', options: ['stdlib.h', 'math.h', 'stdio.h', 'string.h'], correct: 2 },
+      { id: 2, question: 'Format specifier for int?', options: ['%f', '%c', '%d', '%s'], correct: 2 },
+      { id: 3, question: '& in scanf means?', options: ['Multiply', 'Address of variable', 'Logical AND', 'Pointer value'], correct: 1 },
+      { id: 4, question: 'int marks[5] creates array of:', options: ['4 elements', '5 elements', '6 elements', '10 elements'], correct: 1 },
+      { id: 5, question: '*ptr gives:', options: ['Address of ptr', 'Value at address ptr points to', 'Size of ptr', 'NULL'], correct: 1 },
+    ]},
+  },
+  {
+    id: 302, title: 'C++', subject: 'Computer Science', category: 'Computer Science',
+    instructor: 'Ms. Kavya Reddy', duration: '35 hrs', level: 'Intermediate',
+    rating: 4.7, students: 11200,
+    thumbnail: 'https://images.unsplash.com/photo-1542831371-29b0f74f9713?w=400&h=250&fit=crop',
+    description: 'Master C++ with OOP concepts — classes, objects, inheritance, polymorphism, and the STL library.',
+    tags: ['C++', 'OOP', 'Classes'],
+    lessons: [
+      { id: 1, title: 'Classes and Objects', duration: '28 min', videoId: 'GQp1zzTwrIg', completed: false, content: 'Classes and Objects\n\nClass Definition:\nclass Student {\npublic:\n  string name;\n  int age;\n  void display() { cout << name << " " << age; }\n};\n\nCreating Objects:\nStudent s1;\ns1.name = "Alice";\ns1.age = 20;\ns1.display();\n\nConstructor:\nStudent(string n, int a) { name=n; age=a; }\n\nAccess Specifiers:\n- public: accessible everywhere\n- private: only inside class\n- protected: class and derived classes' },
+      { id: 2, title: 'Inheritance and Polymorphism', duration: '32 min', videoId: 'GQp1zzTwrIg', completed: false, content: 'Inheritance and Polymorphism\n\nInheritance:\nclass Animal { public: void eat() {} };\nclass Dog : public Animal { public: void bark() {} };\nDog d; d.eat(); d.bark();\n\nPolymorphism (Virtual Functions):\nclass Shape { public: virtual void area() {} };\nclass Circle : public Shape {\n  public: void area() override { cout << "pi*r2"; }\n};\n\nSTL Vector:\nvector<int> v = {1,2,3,4,5};\nv.push_back(6);\nfor(auto x : v) cout << x;' },
+    ],
+    quiz: { id: 302, questions: [
+      { id: 1, question: 'Class members are private by default?', options: ['Yes', 'No', 'Depends', 'Only in structs'], correct: 0 },
+      { id: 2, question: 'Constructor is called:', options: ['Manually only', 'When object is created', 'When object is deleted', 'Never automatically'], correct: 1 },
+      { id: 3, question: 'Inheritance allows a class to:', options: ['Delete parent methods', 'Reuse parent class properties', 'Hide all parent data', 'Create new types only'], correct: 1 },
+      { id: 4, question: 'Virtual function enables:', options: ['Faster execution', 'Runtime polymorphism', 'Compile-time binding', 'Memory saving'], correct: 1 },
+      { id: 5, question: 'vector in C++ STL is a:', options: ['Fixed-size array', 'Dynamic array', 'Linked list', 'Stack only'], correct: 1 },
+    ]},
+  },
+  {
+    id: 303, title: 'Java', subject: 'Computer Science', category: 'Computer Science',
+    instructor: 'Mr. David Osei', duration: '32 hrs', level: 'Beginner',
+    rating: 4.9, students: 19800,
+    thumbnail: 'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&h=250&fit=crop',
+    description: 'Learn Java from scratch — syntax, OOP, collections, exception handling, and real-world applications.',
+    tags: ['Java', 'OOP', 'Programming'],
+    lessons: [
+      { id: 1, title: 'Java Basics and OOP', duration: '28 min', videoId: 'eIrMbAQSU34', completed: false, content: 'Java Basics\n\nHello World:\npublic class Main {\n  public static void main(String[] args) {\n    System.out.println("Hello World");\n  }\n}\n\nVariables:\nint age = 20;\ndouble price = 9.99;\nString name = "Alice";\nboolean isStudent = true;\n\nOOP Class:\nclass Student {\n  String name;\n  int age;\n  void display() { System.out.println(name + " " + age); }\n}\nStudent s = new Student();\ns.name = "Alice";\ns.display();' },
+      { id: 2, title: 'Collections and Exception Handling', duration: '30 min', videoId: 'eIrMbAQSU34', completed: false, content: 'Collections and Exception Handling\n\nArrayList:\nArrayList<String> list = new ArrayList<>();\nlist.add("Alice");\nlist.add("Bob");\nfor(String s : list) System.out.println(s);\n\nHashMap:\nHashMap<String,Integer> map = new HashMap<>();\nmap.put("Alice", 90);\nSystem.out.println(map.get("Alice"));\n\nException Handling:\ntry {\n  int result = 10 / 0;\n} catch(ArithmeticException e) {\n  System.out.println("Error: " + e.getMessage());\n} finally {\n  System.out.println("Always runs");\n}' },
+    ],
+    quiz: { id: 303, questions: [
+      { id: 1, question: 'Java main method signature:', options: ['public void main()', 'public static void main(String[] args)', 'static main(String args)', 'void main(String args)'], correct: 1 },
+      { id: 2, question: 'Dynamic arrays in Java:', options: ['Array', 'LinkedList', 'ArrayList', 'HashMap'], correct: 2 },
+      { id: 3, question: 'Encapsulation means:', options: ['Hiding data with private + getters/setters', 'Making all fields public', 'Inheriting from parent', 'Overriding methods'], correct: 0 },
+      { id: 4, question: 'try-catch is used for:', options: ['Loops', 'Exception handling', 'Creating objects', 'Importing libraries'], correct: 1 },
+      { id: 5, question: 'extends keyword is used for:', options: ['Implementing interface', 'Inheritance', 'Creating objects', 'Exception handling'], correct: 1 },
+    ]},
+  },
+  {
+    id: 304, title: 'Python', subject: 'Computer Science', category: 'Computer Science',
+    instructor: 'Dr. Meera Nair', duration: '28 hrs', level: 'Beginner',
+    rating: 4.8, students: 16700,
+    thumbnail: 'https://images.unsplash.com/photo-1526379095098-d400fd0bf935?w=400&h=250&fit=crop',
+    description: 'Learn Python from scratch — variables, loops, functions, OOP, file handling, and real projects.',
+    tags: ['Python', 'Programming', 'OOP'],
+    lessons: [
+      { id: 1, title: 'Python Basics', duration: '25 min', videoId: '_uQrJ0TkZlc', completed: false, content: 'Python Basics\n\nVariables:\nname = "Alice"\nage = 16\nheight = 1.65\n\nData Types:\n- int: 42\n- float: 3.14\n- str: "hello"\n- bool: True/False\n- list: [1,2,3]\n- dict: {"key":"value"}\n\nInput/Output:\nname = input("Enter name: ")\nprint("Hello,", name)\n\nIf Statement:\nif age >= 18:\n  print("Adult")\nelse:\n  print("Minor")\n\nFor Loop:\nfor i in range(5):\n  print(i)' },
+      { id: 2, title: 'Functions and OOP', duration: '30 min', videoId: '_uQrJ0TkZlc', completed: false, content: 'Functions and OOP\n\nFunctions:\ndef greet(name):\n  return "Hello, " + name\nprint(greet("Alice"))\n\nLists:\nstudents = ["Alice", "Bob"]\nstudents.append("Charlie")\nprint(len(students))\n\nOOP Class:\nclass Student:\n  def __init__(self, name, age):\n    self.name = name\n    self.age = age\n  def display(self):\n    print(self.name, self.age)\n\ns = Student("Alice", 20)\ns.display()\n\nInheritance:\nclass Dog(Animal):\n  def speak(self):\n    return "Woof!"' },
+    ],
+    quiz: { id: 304, questions: [
+      { id: 1, question: 'print() does what?', options: ['Stores data', 'Displays on screen', 'Creates variable', 'Deletes data'], correct: 1 },
+      { id: 2, question: 'len([1,2,3,4]) returns?', options: ['3', '4', '5', '0'], correct: 1 },
+      { id: 3, question: 'Keyword to define a function?', options: ['function', 'define', 'def', 'func'], correct: 2 },
+      { id: 4, question: '__init__ in Python is:', options: ['A loop', 'A constructor method', 'A destructor', 'A decorator'], correct: 1 },
+      { id: 5, question: 'Inheritance in Python:', options: ['class Child(Parent):', 'class Child extends Parent:', 'class Child implements Parent:', 'class Child inherits Parent:'], correct: 0 },
+    ]},
+  },
+];
